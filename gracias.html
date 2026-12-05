@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Svetlana</title><link rel="stylesheet" href="style.css"></head><body data-title="title_thanks"><header class="nav"><a class="logo" href="index.html">Svetlana<span data-i18n="logo_sub"></span></a>
+<nav><a href="index.html#inmuebles" data-i18n="nav_props"></a><a href="index.html#como" data-i18n="nav_how"></a><a href="newsletter.html" data-i18n="nav_news"></a><a class="btn sm" href="index.html#contacto" data-i18n="nav_contact"></a><div class="lang"><button data-l="ru">RU</button><button data-l="es">ES</button><button data-l="en">EN</button><button data-l="ca">CA</button></div></nav></header><main><section class="hero small center"><div><h1 id="gt" data-i18n="g_h"></h1><p class="lead" id="gp" data-i18n="g_p"></p>
+<p><a id="waLink" class="btn" href="https://wa.me/34640261435" data-i18n="g_btn"></a></p>
+<p class="sub"><span data-i18n="g_redir"></span> <b id="cd">5</b> s…</p><p><a href="index.html" data-i18n="g_back"></a></p></div></section></main>
+<script src="i18n.js"></script>
+<script>
+var news=new URLSearchParams(location.search).get("origen")==="newsletter",WA="34640261435";
+function url(){return "https://wa.me/"+WA+"?text="+encodeURIComponent(t(news?"g_wan":"g_wa"))}
+function upd(){document.getElementById("waLink").href=url();if(news){document.getElementById("gt").textContent=t("gn_h");document.getElementById("gp").textContent=t("gn_p")}}
+document.addEventListener("langchange",upd);upd();
+var n=5,tm=setInterval(function(){n--;document.getElementById("cd").textContent=n;if(n<=0){clearInterval(tm);location.href=url()}},1000);
+document.getElementById("y")&&0;</script></body></html>

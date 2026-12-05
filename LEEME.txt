@@ -1,0 +1,6 @@
+INSTRUCCIONES
+1. Fotos: guarda las 14 imágenes en /images como prop-01.jpg ... prop-14.jpg.
+2. Formularios: sustituye TU_ID_AQUI y TU_ID_NEWSLETTER (index.html y newsletter.html) por endpoints reales (p. ej. Formspree). Con TU_ID el envío es solo demo.
+3. WhatsApp: 34640261435 (de sus anuncios públicos). Cámbialo en index.html y gracias.html si es otro.
+4. Idiomas: ruso por defecto; ES/EN/CA con el selector. Todos los textos están en i18n.js. El idioma se guarda en el navegador y se envía en el campo "idioma" del formulario. Se puede forzar con ?lang=es.
+5. Revisa las traducciones al catalán y al inglés con un nativo, y rellena privacidad.html con datos reales (RGPD).
