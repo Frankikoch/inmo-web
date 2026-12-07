@@ -1,5 +1,5 @@
 var y=document.getElementById("y");y&&(y.textContent=new Date().getFullYear());
-var N8N_WEBHOOK_URL="URL="https://n8n.excelbite.info/webhook/inmobiliaria-lead";
+var N8N_WEBHOOK_URL="https://n8n.excelbite.info/webhook/inmobiliaria-lead";
 document.querySelectorAll("form[data-endpoint]").forEach(function(f){
 f.addEventListener("submit",function(e){e.preventDefault();
 if(f.querySelector(".hp").value)return;
